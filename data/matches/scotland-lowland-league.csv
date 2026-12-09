@@ -33,6 +33,7 @@ event_id,date,home,away,home_goals,away_goals,close_1,close_x,close_2,close_tl,c
 31487885697,2026-11-07 15:00,Brechin City FC,Broxburn Athletic,4,0,,,,,,
 31622745501,2026-11-07 15:00,Cumbernauld Colts FC,Cumnock,2,2,,,,,,
 32111689649,2026-11-07 15:00,Bo'ness United FC,Dunipace FC,3,1,,,,,,
+31566221916,2026-11-08 19:45,Celtic B U21,Kilwinning Rangers,2,0,,,,,,
 29540350603,2026-11-13 20:00,Gretna FC 2008,Dalbeattie Star FC,2,0,1.142,7.500,12.000,4,2.000,1.800
 31335093933,2026-11-14 15:00,Cowdenbeath,Tranent FC,0,3,,,,,,
 31697316286,2026-11-14 15:00,Kilwinning Rangers,Cumnock,2,2,,,,,,
@@ -66,3 +67,5 @@ event_id,date,home,away,home_goals,away_goals,close_1,close_x,close_2,close_tl,c
 31553160465,2026-12-05 15:00,Lochee United,East Stirlingshire,2,1,1.500,4.750,4.200,3.5,1.825,1.975
 32108936636,2026-12-05 15:00,Pollok FC,Kilwinning Rangers,4,3,,,,,,
 32161508627,2026-12-05 15:00,Berwick Rangers,Dunipace FC,2,3,,,,,,
+29070637022,2026-12-08 19:45,Albion Rovers,Beith Juniors FC,2,0,1.909,4.000,2.875,3.25,2.000,1.800
+31643273182,2026-12-08 19:45,Caledonian Braves FC,Auchinleck Talbot,1,0,,,,,,
