@@ -58,8 +58,8 @@ event_id,date,home,away,home_goals,away_goals,close_1,close_x,close_2,close_tl,c
 29160918964,2026-12-05 15:00,Cowdenbeath,Bo'ness United FC,4,0,,,,,,
 29298676786,2026-12-05 15:00,Beith Juniors FC,Dalbeattie Star FC,5,2,,,,,,
 29503230423,2026-12-05 15:00,Tranent FC,Hill Of Beath Hawthorn FC,4,0,,,,,,
-29589442837,2026-12-05 15:00,Albion Rovers,Newton Stewart FC,0,0,,,,,,
-29983578282,2026-12-05 15:00,Linlithgow Rose,Brechin City FC,0,0,,,,,,
+29589442837,2026-12-05 15:00,Albion Rovers,Newton Stewart FC,4,2,,,,,,
+29983578282,2026-12-05 15:00,Linlithgow Rose,Brechin City FC,4,2,,,,,,
 30718663514,2026-12-05 15:00,Cumbernauld Colts FC,Celtic B U21,0,2,2.550,4.200,2.100,4,1.975,1.825
 31072245913,2026-12-05 15:00,Johnstone Burgh FC,Auchinleck Talbot,2,1,,,,,,
 31105024264,2026-12-05 15:00,Broxburn Athletic,Bonnyrigg Rose,0,2,,,,,,
@@ -69,3 +69,8 @@ event_id,date,home,away,home_goals,away_goals,close_1,close_x,close_2,close_tl,c
 32161508627,2026-12-05 15:00,Berwick Rangers,Dunipace FC,2,3,,,,,,
 29070637022,2026-12-08 19:45,Albion Rovers,Beith Juniors FC,2,0,1.909,4.000,2.875,3.25,2.000,1.800
 31643273182,2026-12-08 19:45,Caledonian Braves FC,Auchinleck Talbot,1,0,,,,,,
+28151347116,2026-12-09 19:45,Cumnock,Dalbeattie Star FC,1,1,1.055,15.000,21.000,4.75,1.825,1.975
+30614982840,2026-12-09 19:45,Johnstone Burgh FC,Cumbernauld Colts FC,2,3,1.800,3.800,3.400,3,1.825,1.975
+31232250289,2026-12-09 19:45,Troon FC,Newton Stewart FC,4,0,,,,,,
+31547975090,2026-12-09 19:45,Pollok FC,Gretna FC 2008,3,3,,,,,,
+31892315026,2026-12-09 19:45,Largs Thistle FC,Clydebank FC,0,2,,,,,,
