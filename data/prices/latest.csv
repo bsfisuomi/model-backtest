@@ -1,13 +1,5 @@
 league,event_id,kickoff_utc,home,away,p_home_2way,exp_goals,lam_home,lam_away,fair_ah0_home,fair_ah0_away,fair_o25,fair_u25
-armenia-premier-league,75881502,2026-12-14 10:30,FC Van Charentsavan,FC Alashkert Yerevan,0.1577,3.082,0.945,2.137,5.147,1.241,1.681,2.469
-ukraine-premier-league,72409840,2026-12-14 11:00,FC Obolon Kyiv,FC Epitsentr Kamianets-Podilskyi,0.4233,2.286,1.039,1.247,2.335,1.749,2.499,1.667
-armenia-premier-league,75881504,2026-12-14 11:00,FC Ararat-Armenia,Ararat Yerevan FC,0.8694,2.903,2.052,0.851,1.224,5.472,1.803,2.246
-greece-super-league-2,74172606,2026-12-14 13:00,Anagennisi Karditsas 1904,Nestos Chrysoupoli FC,0.6669,1.973,1.18,0.793,1.55,2.819,3.164,1.462
-azerbaijan-premier-league,73409372,2026-12-14 13:00,Turan Tovuz,Araz Nakhchivan PFK,0.8084,2.744,1.855,0.889,1.292,4.42,1.934,2.071
-algeria-ligue-1,75049158,2026-12-14 14:00,Ben Aknoun,MC Alger,0.338,2.19,0.886,1.304,2.824,1.548,2.67,1.599
-nigeria-premier-league,77702714,2026-12-14 15:00,Shooting Stars,Niger Tornadoes FC,0.7928,2.201,1.47,0.731,1.339,3.949,2.649,1.606
-azerbaijan-premier-league,73409378,2026-12-14 15:15,Neftchi Baku PFC,Imisli FK,0.8701,2.877,2.035,0.842,1.224,5.462,1.823,2.216
-ukraine-premier-league,72409852,2026-12-14 16:00,Karpaty Lviv,FC Kryvbas Kriviy Rih,0.7595,2.734,1.777,0.957,1.355,3.817,1.943,2.06
+ukraine-premier-league,72409852,2026-12-14 16:00,Karpaty Lviv,FC Kryvbas Kriviy Rih,0.7596,2.734,1.777,0.957,1.355,3.818,1.943,2.061
 croatia-hnl,71913166,2026-12-14 17:00,NK Lokomotiva Zagreb,GNK Dinamo Zagreb,0.1615,3.318,1.023,2.294,5.253,1.235,1.553,2.81
 greece-super-league,72936182,2026-12-14 17:00,AE Kifisia FC,OFI Crete,0.608,2.634,1.486,1.148,1.652,2.534,2.04,1.961
 cyprus-1st-division,73160534,2026-12-14 17:00,Pafos FC,Karmiotissa FC,0.9198,2.691,1.968,0.723,1.192,6.2,1.983,2.017
@@ -32,6 +24,7 @@ england-premier-league,75807060,2026-12-14 20:00,Hull City,Tottenham Hotspur,0.2
 portugal-liga-portugal,72531068,2026-12-14 20:15,SL Benfica,SC Braga,0.8207,3.131,2.137,0.995,1.261,4.828,1.651,2.536
 portugal-liga-portugal-2,72531722,2026-12-14 20:45,GD Chaves,FC Porto B,0.6646,3.079,1.838,1.241,1.502,2.992,1.682,2.465
 cyprus-1st-division,73160530,2026-12-15 17:00,Omonia Aradippou,AC Omonia Nicosia,0.156,2.897,0.886,2.011,5.039,1.248,1.807,2.239
+romania-liga-2,77264944,2026-12-15 17:00,CS Concordia Chiajna,Csa Steaua Bucuresti,0.635,3.229,1.872,1.357,1.562,2.778,1.597,2.674
 england-amateur-northern-premier-league-premier-division,77465216,2026-12-15 19:45,Gainsborough Trinity,Alfreton Town FC,0.6379,3.282,1.908,1.374,1.553,2.807,1.57,2.754
 england-amateur-national-league-south,76077318,2026-12-15 19:45,Salisbury FC,Dorking Wanderers,0.5042,2.881,1.448,1.433,1.983,2.017,1.82,2.22
 england-amateur-southern-league-premier-division-central,77066058,2026-12-15 19:45,Stourbridge FC,Anstey Nomads,0.4662,3.065,1.471,1.594,2.152,1.868,1.692,2.446
@@ -49,17 +42,27 @@ england-amateur-national-league-south,76122816,2026-12-15 19:45,Weston-super-Mar
 england-league-one,76234264,2026-12-15 19:45,Peterborough United,Notts County,0.5981,2.025,1.13,0.895,1.701,2.427,3.029,1.493
 england-amateur-southern-league-premier-division-central,76787744,2026-12-15 19:45,Halesowen Town FC,Peterborough Sports,0.6138,3.29,1.867,1.423,1.613,2.631,1.566,2.767
 japan-jleague,72149912,2026-12-16 10:00,Gamba Osaka,Kashiwa Reysol,0.3746,2.875,1.224,1.651,2.669,1.599,1.824,2.213
+serbia-prva-liga,77821676,2026-12-16 16:00,FK Loznica,FK Metalac Gornji Milanovac,0.6655,2.539,1.516,1.022,1.524,2.907,2.146,1.873
 greece-super-league,76407802,2026-12-16 17:00,Atromitos Athinon,AEK Athens,0.1749,3.138,0.99,2.148,4.902,1.256,1.648,2.544
 poland-ekstraklasa,77568298,2026-12-16 19:00,Jagiellonia Bialystok,Pogon Szczecin,0.6195,2.674,1.526,1.148,1.622,2.609,2.0,2.0
 england-league-two,72342482,2026-12-17 20:00,Crewe Alexandra,Salford City,0.3654,2.694,1.133,1.561,2.711,1.584,1.981,2.02
 turkiye-super-lig,72723396,2026-12-18 17:00,Kasimpasa Istanbul,Fenerbahce Istanbul,0.2449,3.243,1.143,2.1,3.962,1.338,1.59,2.696
 italy-serie-a,71945492,2026-12-18 17:30,Frosinone Calcio,Lazio Rome,0.4398,2.874,1.334,1.54,2.279,1.782,1.825,2.212
+germany-2-bundesliga,72514060,2026-12-18 17:30,1 FC Nuremberg,VfL 1899 Osnabruck,0.6869,2.989,1.822,1.167,1.462,3.167,1.741,2.349
+germany-2-bundesliga,72514066,2026-12-18 17:30,Energie Cottbus,Holstein Kiel,0.4257,2.777,1.266,1.511,2.35,1.741,1.904,2.106
+switzerland-challenge-league,72176680,2026-12-18 18:30,FC Wil 1900,Stade Lausanne Ouchy,0.3434,3.116,1.271,1.846,2.932,1.518,1.66,2.515
+switzerland-challenge-league,72176682,2026-12-18 18:30,FC Rapperswil-Jona,Etoile Carouge FC,0.5099,2.912,1.473,1.439,1.96,2.041,1.796,2.256
+switzerland-challenge-league,72176688,2026-12-18 18:30,FC Stade Nyonnais,Yverdon-Sport,0.1934,3.375,1.097,2.278,4.751,1.267,1.526,2.902
 netherlands-eredivisie,72041336,2026-12-18 19:00,SC Telstar,Willem II Tilburg,0.7253,3.629,2.29,1.338,1.367,3.726,1.424,3.359
 netherlands-eerste-divisie,72044912,2026-12-18 19:00,De Graafschap,Heracles Almelo,0.293,3.798,1.44,2.358,3.556,1.391,1.368,3.714
 netherlands-eerste-divisie,72044914,2026-12-18 19:00,FC Dordrecht,FC Den Bosch,0.5064,3.179,1.602,1.577,1.973,2.028,1.624,2.602
+netherlands-eerste-divisie,72044916,2026-12-18 19:00,FC Volendam,FC Emmen,0.5758,3.769,2.054,1.715,1.709,2.41,1.377,3.65
+netherlands-eerste-divisie,72044918,2026-12-18 19:00,Helmond Sport,Jong AZ Alkmaar,0.4957,3.629,1.805,1.824,2.019,1.981,1.424,3.36
 netherlands-eerste-divisie,72044920,2026-12-18 19:00,MVV Maastricht,TOP Oss,0.6118,2.927,1.657,1.27,1.631,2.584,1.785,2.274
 netherlands-eerste-divisie,72044922,2026-12-18 19:00,NAC Breda,Roda JC Kerkrade,0.7784,3.123,2.061,1.061,1.311,4.211,1.656,2.524
 netherlands-eerste-divisie,72044924,2026-12-18 19:00,RKC Waalwijk,Jong Ajax Amsterdam,0.7689,3.653,2.393,1.26,1.302,4.314,1.415,3.407
+netherlands-eerste-divisie,72044928,2026-12-18 19:00,Jong PSV Eindhoven,FC Eindhoven,0.6193,3.155,1.8,1.355,1.604,2.656,1.638,2.568
+switzerland-challenge-league,72176686,2026-12-18 19:15,FC Aarau,FC Winterthur,0.5123,3.053,1.549,1.504,1.95,2.053,1.699,2.43
 italy-serie-b,73093250,2026-12-18 19:30,Hellas Verona,US Cremonese,0.6545,2.476,1.463,1.012,1.55,2.818,2.222,1.818
 scotland-championship,72202776,2026-12-18 19:30,Queens Park FC,Raith Rovers FC,0.2917,2.542,0.962,1.58,3.252,1.444,2.142,1.876
 germany-bundesliga,72513382,2026-12-18 19:30,Bayern Munich,Werder Bremen,0.9286,4.122,3.031,1.091,1.136,8.335,1.283,4.53
@@ -72,7 +75,12 @@ japan-jleague,72149976,2026-12-19 05:00,Mito Hollyhock,FC Tokyo,0.1972,2.816,0.9
 japan-jleague,72149982,2026-12-19 05:00,Nagoya Grampus,Sanfrecce Hiroshima,0.3161,2.587,1.014,1.572,3.059,1.486,2.091,1.916
 japan-jleague,72149990,2026-12-19 05:30,Avispa Fukuoka,Shimizu S-Pulse,0.5764,2.403,1.311,1.092,1.746,2.341,2.319,1.758
 japan-jleague,72149992,2026-12-19 05:30,V-Varen Nagasaki,Urawa Red Diamonds,0.323,2.454,0.972,1.482,2.978,1.506,2.251,1.8
+australia-a-league-women,73928204,2026-12-19 05:55,Melbourne City FC,Melbourne Victory,0.6294,2.324,1.34,0.984,1.612,2.633,2.437,1.696
+australia-a-league-women,73928206,2026-12-19 06:00,Canberra United FC,Newcastle Jets,0.7487,2.925,1.884,1.041,1.361,3.768,1.786,2.272
+australia-a-league-women,73928208,2026-12-19 09:00,Perth Glory FC,Western Sydney Wanderers,0.5722,2.281,1.238,1.042,1.762,2.313,2.508,1.663
 turkiye-super-lig,72723404,2026-12-19 10:30,Konyaspor,Eyupspor,0.8217,3.027,2.067,0.96,1.265,4.778,1.716,2.397
+germany-2-bundesliga,72514050,2026-12-19 12:00,VFL Wolfsburg,Arminia Bielefeld,0.6696,3.013,1.807,1.206,1.494,3.022,1.725,2.379
+germany-2-bundesliga,72514064,2026-12-19 12:00,Karlsruher SC,Dynamo Dresden,0.4956,2.835,1.41,1.425,2.018,1.982,1.855,2.169
 england-championship,72340176,2026-12-19 12:30,Birmingham City,West Ham United,0.4494,2.952,1.387,1.565,2.232,1.811,1.767,2.304
 england-championship,72340178,2026-12-19 12:30,Bristol City,Cardiff City,0.5739,3.012,1.638,1.374,1.735,2.36,1.726,2.378
 england-championship,72340186,2026-12-19 12:30,Millwall FC,Charlton Athletic,0.726,2.97,1.876,1.094,1.394,3.538,1.754,2.326
@@ -88,6 +96,7 @@ england-national-league,72740942,2026-12-19 12:30,Woking FC,Eastleigh FC,0.6934,
 england-premier-league,72221500,2026-12-19 12:30,Brentford FC,Newcastle United,0.6502,2.691,1.584,1.107,1.55,2.82,1.984,2.016
 spain-laliga,72478802,2026-12-19 13:00,Sevilla FC,Racing Santander,0.7491,3.491,2.249,1.242,1.336,3.978,1.476,3.1
 italy-serie-b,73093242,2026-12-19 14:00,Benevento Calcio,Pisa SC,0.5655,2.671,1.439,1.231,1.771,2.298,2.003,1.997
+italy-serie-b,73093244,2026-12-19 14:00,Carrarese Calcio,US Avellino,0.5666,2.157,1.164,0.993,1.782,2.279,2.735,1.576
 italy-serie-b,73093252,2026-12-19 14:00,Juve Stabia,Mantova 1911,0.4904,2.525,1.248,1.277,2.038,1.963,2.162,1.861
 italy-serie-b,73093254,2026-12-19 14:00,L.R. Vicenza,FC Sudtirol Bolzano,0.6193,2.818,1.608,1.21,1.616,2.622,1.87,2.149
 italy-serie-b,73093256,2026-12-19 14:00,Calcio Padova,Cesena FC,0.5698,2.559,1.386,1.173,1.76,2.315,2.122,1.892
@@ -131,11 +140,18 @@ england-league-two,72342494,2026-12-19 15:00,Rochdale AFC,Bristol Rovers,0.3739,
 england-league-two,72342496,2026-12-19 15:00,Swindon Town,Tranmere Rovers FC,0.4974,2.266,1.13,1.137,2.01,1.99,2.532,1.653
 england-league-two,72342498,2026-12-19 15:00,Walsall FC,Shrewsbury Town,0.6195,2.698,1.54,1.158,1.621,2.612,1.977,2.024
 england-league-two,72342500,2026-12-19 15:00,York City FC,Crawley Town,0.8146,2.964,2.013,0.951,1.275,4.633,1.758,2.318
+northern-ireland-premiership,72346470,2026-12-19 15:00,Coleraine FC,Bangor FC,0.9205,3.164,2.315,0.849,1.173,6.788,1.633,2.581
+northern-ireland-premiership,72346472,2026-12-19 15:00,Crusaders FC,Glentoran FC,0.2139,3.03,1.017,2.012,4.27,1.306,1.714,2.4
+northern-ireland-premiership,72346474,2026-12-19 15:00,Dungannon Swifts,Ballymena United,0.5749,2.66,1.449,1.212,1.742,2.347,2.014,1.987
+northern-ireland-premiership,72346476,2026-12-19 15:00,Limavady United FC,Larne FC,0.1485,3.283,0.991,2.292,5.464,1.224,1.569,2.757
+northern-ireland-premiership,72346478,2026-12-19 15:00,Linfield FC,Cliftonville FC,0.7467,2.871,1.846,1.025,1.367,3.728,1.827,2.209
+northern-ireland-premiership,72346480,2026-12-19 15:00,Portadown FC,Carrick Rangers,0.368,2.836,1.197,1.639,2.71,1.585,1.855,2.17
 greece-super-league,72936194,2026-12-19 15:00,Volos NPS,APO Levadiakos FC,0.5412,2.452,1.286,1.166,1.853,2.173,2.253,1.798
 spain-laliga,72478804,2026-12-19 15:15,Valencia CF,Espanyol Barcelona,0.6086,2.252,1.271,0.981,1.665,2.503,2.557,1.642
 netherlands-eredivisie,72041320,2026-12-19 15:30,Excelsior Rotterdam,AZ Alkmaar,0.2877,3.152,1.186,1.967,3.448,1.409,1.639,2.564
 netherlands-eerste-divisie,72044926,2026-12-19 15:30,VVV Venlo,Jong FC Utrecht,0.7237,4.032,2.541,1.491,1.354,3.824,1.305,4.282
 turkiye-super-lig,72723406,2026-12-19 16:00,Galatasaray Istanbul,Alanyaspor,0.8978,3.462,2.495,0.967,1.178,6.606,1.488,3.05
+italy-serie-b,73093248,2026-12-19 16:15,Empoli FC,Sampdoria Genoa,0.4529,2.599,1.227,1.372,2.204,1.83,2.078,1.928
 switzerland-super-league,72654328,2026-12-19 17:00,Grasshopper Club Zurich,FC Luzern,0.3899,3.572,1.553,2.019,2.63,1.614,1.445,3.249
 italy-serie-a,71945498,2026-12-19 17:00,AC Milan,Como 1907,0.5114,2.96,1.5,1.46,1.954,2.048,1.761,2.314
 switzerland-super-league,74379886,2026-12-19 17:00,Lausanne-Sport,FC St. Gallen 1879,0.381,3.251,1.396,1.854,2.664,1.601,1.586,2.707
@@ -143,26 +159,35 @@ england-national-league,72740944,2026-12-19 17:30,Altrincham FC,Boreham Wood FC,
 england-national-league,72740946,2026-12-19 17:30,Forest Green Rovers,Scunthorpe United,0.6994,3.433,2.117,1.316,1.419,3.385,1.5,3.0
 england-national-league,72740948,2026-12-19 17:30,Worthing FC,Gateshead FC,0.787,3.475,2.31,1.165,1.286,4.5,1.483,3.072
 greece-super-league,72936190,2026-12-19 17:30,Asteras Tripolis,PAOK Thessaloniki,0.2584,3.12,1.123,1.997,3.755,1.363,1.658,2.52
+spain-laliga-2,72477698,2026-12-19 17:30,Burgos CF,Girona FC,0.4389,2.711,1.257,1.454,2.277,1.783,1.964,2.037
 spain-laliga,72478798,2026-12-19 17:30,CA Osasuna,Villarreal CF,0.3866,2.665,1.154,1.512,2.57,1.637,2.009,1.991
 england-premier-league,72221508,2026-12-19 17:30,Liverpool FC,Tottenham Hotspur,0.7277,2.515,1.591,0.924,1.413,3.419,2.174,1.852
 germany-bundesliga,72513384,2026-12-19 17:30,RB Leipzig,Borussia Dortmund,0.5509,3.302,1.751,1.551,1.803,2.245,1.56,2.785
 netherlands-eredivisie,72041326,2026-12-19 17:45,Fortuna Sittard,Sparta Rotterdam,0.5512,3.279,1.739,1.54,1.803,2.246,1.572,2.749
 greece-super-league,72936196,2026-12-19 18:00,AE Kifisia FC,Atromitos Athinon,0.591,2.825,1.565,1.26,1.691,2.447,1.864,2.157
+portugal-liga-portugal,72531072,2026-12-19 18:00,FC Alverca SAD,Gil Vicente Barcelos,0.5432,2.223,1.169,1.054,1.851,2.175,2.608,1.622
+italy-serie-b,73093240,2026-12-19 18:30,Ascoli Calcio 1898,Modena FC,0.4426,2.333,1.087,1.246,2.243,1.804,2.423,1.703
 netherlands-eerste-divisie,72044910,2026-12-19 19:00,Almere City FC,Vitesse Arnhem,0.6583,3.168,1.88,1.289,1.512,2.954,1.63,2.587
 switzerland-super-league,74379896,2026-12-19 19:30,FC Basel 1893,FC Zurich,0.6876,3.438,2.098,1.341,1.441,3.268,1.498,3.009
+germany-2-bundesliga,72514062,2026-12-19 19:30,VfL Bochum,1. FC Magdeburg,0.5834,2.577,1.416,1.161,1.72,2.388,2.101,1.908
 italy-serie-a,71945500,2026-12-19 19:45,AS Roma,Juventus Turin,0.5749,3.767,2.051,1.716,1.712,2.404,1.378,3.646
 england-national-league,72740950,2026-12-19 19:45,Tamworth FC,Hartlepool United,0.5675,2.978,1.609,1.37,1.756,2.323,1.748,2.336
 spain-laliga,72478794,2026-12-19 20:00,FC Barcelona,Real Sociedad San Sebastian,0.92,4.384,3.206,1.178,1.135,8.429,1.23,5.347
 netherlands-eredivisie,72041322,2026-12-19 20:00,FC Utrecht,SC Heerenveen,0.5264,3.259,1.681,1.578,1.893,2.12,1.582,2.72
+portugal-liga-portugal,72531076,2026-12-19 20:30,FC Arouca,Casa Pia Lisbon,0.7353,2.244,1.429,0.815,1.416,3.405,2.571,1.637
 netherlands-eredivisie,72041330,2026-12-20 11:15,NEC Nijmegen,ADO Den Haag,0.7665,3.364,2.199,1.165,1.317,4.158,1.531,2.884
 italy-serie-a,71945490,2026-12-20 11:30,ACF Fiorentina,Bologna FC,0.6128,2.857,1.619,1.237,1.631,2.584,1.839,2.193
 england-national-league,72740952,2026-12-20 12:00,FC Halifax Town,Solihull Moors FC,0.6423,3.045,1.779,1.267,1.552,2.81,1.704,2.421
 scotland-premiership,72201778,2026-12-20 12:00,Aberdeen FC,Celtic Glasgow,0.2334,3.312,1.147,2.165,4.137,1.319,1.555,2.802
+belgium-first-division-a,72366522,2026-12-20 12:30,Standard Liege,RSC Anderlecht,0.4265,3.011,1.374,1.637,2.357,1.737,1.726,2.377
+spain-laliga-2,72477692,2026-12-20 13:00,Albacete Balompie,RCD Mallorca,0.4254,2.307,1.051,1.256,2.326,1.754,2.464,1.683
 spain-laliga,72478800,2026-12-20 13:00,Rayo Vallecano,Malaga CF,0.7469,3.333,2.143,1.19,1.346,3.893,1.545,2.834
 england-league-two,72342480,2026-12-20 13:00,Colchester United,Fleetwood Town,0.5325,2.211,1.148,1.062,1.886,2.129,2.631,1.613
+turkiye-super-lig,72723410,2026-12-20 13:00,Samsunspor,Gaziantep FK,0.6634,3.127,1.864,1.263,1.502,2.99,1.654,2.529
 switzerland-super-league,74379898,2026-12-20 13:00,FC Vaduz,FC Lugano,0.3521,3.641,1.503,2.138,2.936,1.517,1.42,3.383
 netherlands-eredivisie,72041324,2026-12-20 13:30,Feyenoord Rotterdam,FC Twente Enschede,0.6451,3.586,2.1,1.486,1.525,2.904,1.439,3.277
 netherlands-eredivisie,72041334,2026-12-20 13:30,SC Cambuur,FC Groningen,0.4034,3.928,1.739,2.189,2.56,1.641,1.331,4.019
+italy-serie-b,73093246,2026-12-20 14:00,US Catanzaro,SS Arezzo,0.6763,2.726,1.645,1.081,1.494,3.025,1.951,2.052
 italy-serie-a,71945504,2026-12-20 14:00,Torino FC,Cagliari Calcio,0.6335,2.595,1.503,1.093,1.591,2.691,2.081,1.925
 italy-serie-a,71945506,2026-12-20 14:00,Venezia FC,AC Monza,0.6524,2.816,1.661,1.155,1.539,2.854,1.871,2.148
 england-national-league,72740954,2026-12-20 14:00,Wealdstone FC,Barrow AFC,0.4794,2.746,1.339,1.407,2.087,1.92,1.932,2.073
@@ -174,22 +199,35 @@ germany-bundesliga,72513388,2026-12-20 14:30,SC Freiburg,VfB Stuttgart,0.5621,2.
 greece-super-league,72936200,2026-12-20 15:00,Olympiacos Piraeus,Panaitolikos Agrinio,0.9477,2.696,2.006,0.69,1.173,6.787,1.978,2.022
 spain-laliga,72478790,2026-12-20 15:15,RC Celta de Vigo,Atletico Madrid,0.3383,3.149,1.275,1.874,2.979,1.505,1.641,2.56
 switzerland-super-league,74379884,2026-12-20 15:30,FC Thun,FC Sion,0.3996,3.721,1.639,2.082,2.573,1.636,1.392,3.548
+portugal-liga-portugal,72531082,2026-12-20 15:30,Nacional da Madeira,Moreirense FC,0.562,2.549,1.368,1.181,1.785,2.275,2.134,1.882
 greece-super-league,72936202,2026-12-20 15:30,Panathinaikos Athens,POT Iraklis,0.9245,2.78,2.039,0.741,1.185,6.401,1.902,2.109
 switzerland-super-league,74379900,2026-12-20 15:30,Servette Geneva,Young Boys Bern,0.3943,3.636,1.59,2.046,2.603,1.624,1.421,3.373
 netherlands-eredivisie,72041328,2026-12-20 15:45,Go Ahead Eagles,Ajax Amsterdam,0.301,3.808,1.461,2.348,3.469,1.405,1.365,3.738
+turkiye-super-lig,72723408,2026-12-20 16:00,Besiktas Istanbul,Caykur Rizespor,0.8449,3.623,2.517,1.106,1.217,5.604,1.426,3.347
 england-national-league,72740956,2026-12-20 16:00,Carlisle United,Aldershot Town FC,0.8247,3.164,2.165,0.998,1.256,4.913,1.633,2.581
+italy-serie-b,73093258,2026-12-20 16:15,Palermo FC,Virtus Entella,0.7827,2.686,1.779,0.907,1.326,4.064,1.989,2.012
 england-premier-league,72221496,2026-12-20 16:30,Arsenal FC,Manchester United,0.7815,2.997,1.983,1.014,1.313,4.194,1.736,2.359
 greece-super-league,72936198,2026-12-20 16:30,OFI Crete,PAE PS Kalamata,0.6822,2.684,1.629,1.055,1.484,3.064,1.99,2.01
 germany-bundesliga,72513394,2026-12-20 16:30,Union Berlin,TSG Hoffenheim,0.3199,3.202,1.263,1.94,3.148,1.465,1.611,2.636
 italy-serie-a,71945494,2026-12-20 17:00,Genoa CFC,Udinese Calcio,0.6208,2.507,1.433,1.074,1.625,2.6,2.184,1.845
+spain-laliga-2,72477696,2026-12-20 17:30,FC Andorra,Cadiz CF,0.7604,3.122,2.031,1.092,1.336,3.98,1.657,2.523
+spain-laliga-2,72477710,2026-12-20 17:30,Sporting Gijon,CD Leganes,0.6432,2.34,1.368,0.972,1.581,2.722,2.412,1.708
 spain-laliga,72478786,2026-12-20 17:30,Deportivo Alaves,Elche CF,0.7308,3.18,2.017,1.163,1.377,3.653,1.623,2.604
 spain-laliga,72478796,2026-12-20 17:30,Getafe CF,Levante UD,0.6113,2.806,1.588,1.218,1.637,2.57,1.879,2.137
 greece-super-league,72936192,2026-12-20 17:30,Aris Thessaloniki,AEK Athens,0.2684,2.952,1.079,1.874,3.592,1.386,1.767,2.305
+portugal-liga-portugal,72531074,2026-12-20 18:00,Estrela Amadora,Maritimo Madeira,0.5865,2.771,1.528,1.243,1.705,2.418,1.91,2.099
 germany-bundesliga,72513396,2026-12-20 18:30,Schalke 04,Borussia Monchengladbach,0.6023,2.77,1.553,1.217,1.662,2.511,1.911,2.098
 netherlands-eredivisie,72041332,2026-12-20 19:00,PSV Eindhoven,PEC Zwolle,0.938,4.195,3.103,1.092,1.129,8.769,1.267,4.742
 italy-serie-a,71945488,2026-12-20 19:45,Atalanta BC,SSC Napoli,0.4516,2.508,1.182,1.326,2.208,1.828,2.183,1.846
+spain-laliga-2,72477700,2026-12-20 20:00,CD Castellon,Granada CF,0.8085,2.296,1.552,0.744,1.315,4.173,2.482,1.675
+portugal-liga-portugal,72531086,2026-12-20 20:30,Santa Clara Azores,Vitoria SC Guimaraes,0.492,1.955,0.968,0.987,2.029,1.972,3.215,1.451
+turkiye-super-lig,72723394,2026-12-21 17:00,Trabzonspor,Kocaelispor,0.8331,2.616,1.801,0.814,1.272,4.68,2.06,1.944
+portugal-liga-portugal,72531084,2026-12-21 18:45,Rio Ave FC,SL Benfica,0.0728,3.368,0.894,2.474,7.218,1.161,1.529,2.891
 spain-laliga,72478788,2026-12-21 20:00,Athletic Bilbao,Real Betis Seville,0.6419,3.264,1.906,1.359,1.545,2.836,1.579,2.727
 england-premier-league,72221504,2026-12-21 20:00,Chelsea FC,Aston Villa,0.6848,3.409,2.074,1.335,1.448,3.234,1.511,2.958
+portugal-liga-portugal,72531080,2026-12-21 20:45,FC Famalicao,FC Porto,0.1879,3.278,1.056,2.222,4.782,1.264,1.572,2.748
+portugal-liga-portugal,72531078,2026-12-22 18:45,SC Braga,Academico de Viseu FC,0.8384,2.568,1.776,0.793,1.269,4.723,2.112,1.9
+portugal-liga-portugal,72531088,2026-12-22 20:45,Sporting CP,Estoril Praia,0.9065,3.282,2.38,0.903,1.178,6.605,1.57,2.755
 england-premier-league,72221516,2026-12-26 12:30,Aston Villa,Leeds United,0.5617,2.666,1.431,1.235,1.782,2.278,2.008,1.992
 scotland-premiership,72201790,2026-12-26 15:00,Celtic Glasgow,Motherwell FC,0.8766,3.402,2.417,0.985,1.197,6.067,1.514,2.947
 scotland-premiership,72201792,2026-12-26 15:00,Dundee FC,St Mirren FC,0.6096,2.948,1.665,1.282,1.636,2.571,1.77,2.299
