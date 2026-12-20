@@ -283,13 +283,16 @@ event_id,date,home,away,home_goals,away_goals,close_1,close_x,close_2,close_tl,c
 12105213035,2026-12-12 13:30,Montelepre,Castellammare,3,0,2.375,3.200,2.625,2.25,1.800,2.000
 15135557113,2026-12-12 13:30,Pro Gorizia,Muggia 1967,3,1,3.600,3.500,1.800,2.75,1.900,1.900
 29180951763,2026-12-12 13:30,Il Punto Di Svolta,Virtus Stabia,3,0,,,,,,
+29372869264,2026-12-12 13:30,Real Casoria,Rangers Qualiano,0,0,,,,,,
 29390602876,2026-12-12 13:30,Costa D'Amalfi,Telese Terme,3,1,,,,,,
 29473132852,2026-12-12 13:30,Medicina Fossatone,Vis Novafeltria Calcio,1,0,,,,,,
 29628250126,2026-12-12 13:30,Rimini,Valsanterno 2009,4,2,,,,,,
 30158882495,2026-12-12 13:30,Calcio Zola Predosa,Futura Fornovo Medesano,4,0,,,,,,
 30271913292,2026-12-12 13:30,Massa Lombarda,Osteria Grande,1,1,,,,,,
+30532740436,2026-12-12 13:30,Marianella,Santa Maria La Carità,0,0,,,,,,
 30736665197,2026-12-12 13:30,Real Bacoli Sibilla,Boys Caivanese,1,1,,,,,,
 31052303526,2026-12-12 13:30,Apice,Agerola,2,1,,,,,,
+31419030086,2026-12-12 13:30,Heraclea,Città Di Campagna,0,0,,,,,,
 31783133743,2026-12-12 13:30,Imolese Calcio 1919,Sammaurese,3,1,,,,,,
 32129736291,2026-12-12 13:30,Quarto 2012,Albanova,3,2,,,,,,
 32209868780,2026-12-12 13:30,Castellarano,Campagnola,0,1,,,,,,
@@ -299,8 +302,11 @@ event_id,date,home,away,home_goals,away_goals,close_1,close_x,close_2,close_tl,c
 30756699790,2026-12-13 10:00,Castel Volturno,Real Grazzanise,0,1,,,,,,
 32153191150,2026-12-13 10:00,Ercolanese,Polisportiva Gricignano,1,2,,,,,,
 13575289929,2026-12-13 13:30,San Luigi,Fontanafredda,0,3,1.800,3.300,4.000,2.5,1.975,1.825
+28380557798,2026-12-13 13:30,Città Di Solofra,Sanseverinese,0,0,,,,,,
 28530533332,2026-12-13 13:30,Pietracuta,Russi,1,1,,,,,,
+28948337984,2026-12-13 13:30,Castellana Fontana,Rolo Fabbrico,0,0,,,,,,
 28966269543,2026-12-13 13:30,Fratta Terme,Savignanese,1,1,,,,,,
+29032335513,2026-12-13 13:30,Agazzanese,Sant'Agostino,0,0,,,,,,
 29629294093,2026-12-13 13:30,Futball Cava Ronco,Young Santarcangelo,1,0,,,,,,
 29767554337,2026-12-13 13:30,Vis Cittadella,Fidentina Borgo San Donnino,1,2,,,,,,
 29902413446,2026-12-13 13:30,Bobbiese,Brescello Piccardo,0,3,,,,,,
@@ -310,9 +316,19 @@ event_id,date,home,away,home_goals,away_goals,close_1,close_x,close_2,close_tl,c
 30989582944,2026-12-13 13:30,Angri 1927,Rossoblu Castel San Giorgio,2,0,,,,,,
 31166711860,2026-12-13 13:30,Vianese,Atletic CDR Mutina,1,1,,,,,,
 32032756391,2026-12-13 13:30,Alta Hirpinia Sport,Pro Poggiomarino,2,1,,,,,,
+32256463879,2026-12-13 13:30,Arcetana,Pontenurese,0,0,,,,,,
 14525424674,2026-12-13 14:00,Alcamo,Parmonval,3,1,1.550,4.100,4.333,2.75,1.850,1.950
 29369021441,2026-12-13 14:00,Città Di Pontecagnano Faiano Temeraria,Sporting Ponte,1,0,,,,,,
 31359934518,2026-12-13 14:00,Salernum Baronissi,Lions MM Montemiletto,1,0,,,,,,
 12651199730,2026-12-13 19:00,Akragas,Unitas Sciacca,2,0,2.150,3.250,2.875,2.25,1.825,1.975
 31110031779,2026-12-16 13:30,Città Di Campagna,Salernum Baronissi,0,0,,,,,,
 14466519607,2026-12-16 17:00,Taranto,Atletico Acquaviva,3,1,1.571,3.750,4.750,2.75,1.975,1.825
+12435253745,2026-12-19 10:00,Tivoli,Rieti,0,2,3.300,3.600,1.850,3,1.800,2.000
+28612016427,2026-12-19 13:30,Portici,Real Bacoli Sibilla,3,1,,,,,,
+28947970147,2026-12-19 13:30,Boys Caivanese,Castel Volturno,3,1,,,,,,
+29708325817,2026-12-19 13:30,Rangers Qualiano,Pompei,1,2,,,,,,
+29849768663,2026-12-19 13:30,Virtus Stabia,Real Casoria,0,3,,,,,,
+29912203993,2026-12-19 13:30,Pro Poggiomarino,Costa D'Amalfi,0,1,,,,,,
+30508976565,2026-12-19 13:30,Telese Terme,Salernum Baronissi,1,0,,,,,,
+30532334781,2026-12-19 13:30,Rossoblu Castel San Giorgio,Città Di Pontecagnano Faiano Temeraria,2,0,,,,,,
+30761279144,2026-12-19 13:30,Santa Maria La Carità,Il Punto Di Svolta,2,2,,,,,,
