@@ -1,10 +1,8 @@
 league,event_id,kickoff_utc,home,away,p_home_2way,exp_goals,lam_home,lam_away,fair_ah0_home,fair_ah0_away,fair_o25,fair_u25
-egypt-2-division-a,73078946,2026-12-24 12:30,El Entag El Harby,FC Masar,0.3805,2.553,1.096,1.457,2.596,1.626,2.129,1.886
-egypt-2-division-a,73078954,2026-12-24 12:30,La Viena FC,Baladiyyat AL Mehalla,0.4942,1.521,0.755,0.766,2.019,1.981,5.091,1.244
 albania-kategoria-superiore,72814364,2026-12-24 17:30,KF Teuta,KF Egnatia Rrogozhine,0.5983,2.335,1.304,1.031,1.688,2.453,2.42,1.704
 albania-kategoria-superiore,72814366,2026-12-24 17:30,FC Dinamo City,KF Tirana,0.65,2.397,1.41,0.986,1.563,2.775,2.328,1.753
-egypt-2-division-a,73078956,2026-12-25 12:30,Dayrout,El Terasanah,0.2301,2.099,0.723,1.376,3.672,1.374,2.855,1.539
-egypt-2-division-a,73078962,2026-12-25 12:30,Proxy SC,El Dakhleya Sc,0.6009,2.004,1.122,0.882,1.695,2.44,3.082,1.48
+egypt-2-division-a,73078956,2026-12-25 12:30,Dayrout,El Terasanah,0.2294,2.1,0.723,1.378,3.679,1.373,2.854,1.539
+egypt-2-division-a,73078962,2026-12-25 12:30,Proxy SC,El Dakhleya Sc,0.6,2.003,1.121,0.883,1.697,2.435,3.084,1.48
 algeria-ligue-1,77618868,2026-12-25 17:00,USM Alger,MC Alger,0.5406,2.035,1.067,0.968,1.863,2.159,3.005,1.499
 wales-cymru-premier,72522234,2026-12-26 12:00,Barry Town United FC,Pen-y-Bont FC,0.4223,3.254,1.477,1.777,2.395,1.717,1.584,2.711
 albania-kategoria-e-pare,73753252,2026-12-26 12:30,KS Burreli,KF Iliria Fushe-Kruje,0.409,2.184,0.974,1.21,2.402,1.713,2.681,1.595
@@ -169,6 +167,7 @@ portugal-liga-portugal,72531102,2026-12-27 15:30,Santa Clara Azores,Estrela Amad
 italy-serie-b,73093266,2026-12-27 16:15,Cesena FC,Pisa SC,0.4358,2.716,1.254,1.462,2.293,1.773,1.96,2.042
 england-premier-league,72221530,2026-12-27 16:30,Manchester United,Nottingham Forest,0.6901,2.994,1.83,1.163,1.455,3.197,1.738,2.355
 england-premier-league,72221520,2026-12-27 19:00,Crystal Palace,Arsenal FC,0.1721,3.355,1.053,2.302,5.093,1.244,1.535,2.869
+australia-a-league-women,73928218,2026-12-28 06:00,Western Sydney Wanderers,Canberra United FC,0.2905,2.745,1.037,1.708,3.315,1.432,1.933,2.072
 england-amateur-isthmian-league-premier-division,73026240,2026-12-28 13:00,Stanway Rovers,Maldon and Tiptree FC,0.5332,3.087,1.604,1.482,1.87,2.15,1.678,2.475
 england-amateur-isthmian-league-premier-division,73026226,2026-12-28 15:00,Brentwood Town FC,Aveley FC,0.5479,3.25,1.718,1.532,1.815,2.228,1.586,2.706
 england-amateur-isthmian-league-premier-division,73026228,2026-12-28 15:00,Cheshunt FC,Enfield Town,0.3539,3.515,1.455,2.061,2.903,1.525,1.466,3.144
