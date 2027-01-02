@@ -1,17 +1,9 @@
 league,event_id,kickoff_utc,home,away,p_home_2way,exp_goals,lam_home,lam_away,fair_ah0_home,fair_ah0_away,fair_o25,fair_u25
-northern-ireland-championship-1,72347124,2027-01-01 16:00,Newry City AFC,Rathfriland Rangers,0.7802,2.813,1.859,0.953,1.323,4.092,1.874,2.144
-wales-cymru-premier,72522258,2027-01-01 17:15,Colwyn Bay,Caernarfon Town FC,0.4932,3.021,1.498,1.523,2.029,1.972,1.72,2.389
-england-championship,72340252,2027-01-01 17:30,Burnley FC,Sheffield United,0.5412,2.707,1.42,1.287,1.848,2.179,1.969,2.032
-northern-ireland-championship-1,72347118,2027-01-01 19:45,Loughgall FC,Queens University,0.6442,3.268,1.912,1.356,1.539,2.854,1.577,2.733
-england-premier-league,72221566,2027-01-01 20:00,Leeds United,Everton FC,0.6471,2.369,1.39,0.979,1.571,2.752,2.369,1.731
-australia-a-league-women,73928228,2027-01-02 05:50,Sydney FC,Brisbane Roar FC,0.4698,2.346,1.131,1.215,2.122,1.891,2.403,1.713
-australia-a-league-women,73928230,2027-01-02 06:00,Canberra United FC,Melbourne Victory,0.5198,2.219,1.136,1.083,1.929,2.077,2.616,1.619
-australia-a-league-women,73928232,2027-01-02 07:00,Western Sydney Wanderers,Adelaide United FC,0.4067,2.757,1.226,1.531,2.456,1.687,1.922,2.084
 italy-serie-a,71945510,2027-01-02 11:30,Cagliari Calcio,Genoa CFC,0.4792,1.991,0.971,1.02,2.078,1.928,3.117,1.472
 wales-cymru-championship-north,72546796,2027-01-02 12:00,Guilsfield FC,Newtown AFC,0.4768,2.383,1.159,1.224,2.093,1.915,2.348,1.742
 spain-primera-federacion-group-1,72559350,2027-01-02 12:00,CD Mirandes,Cultural Leonesa,0.648,2.175,1.277,0.897,1.578,2.73,2.699,1.588
 scotland-premiership,72201814,2027-01-02 12:30,Dundee FC,Dundee United,0.4606,2.866,1.366,1.5,2.174,1.851,1.831,2.203
-england-premier-league,72221562,2027-01-02 12:30,Brighton & Hove Albion,Manchester United,0.6103,2.901,1.64,1.261,1.636,2.572,1.804,2.243
+england-premier-league,72221562,2027-01-02 12:30,Brighton & Hove Albion,Manchester United,0.6105,2.901,1.641,1.261,1.636,2.573,1.804,2.244
 cyprus-2nd-division,74084672,2027-01-02 12:30,Asil Lysis,Apea Akrotiriou,0.7104,2.066,1.287,0.779,1.466,3.147,2.931,1.518
 israel-premier-league,72225526,2027-01-02 13:00,Maccabi Haifa FC,Hapoel Ironi Kiryat Shmona FC,0.8033,3.212,2.163,1.049,1.277,4.609,1.606,2.649
 england-national-league,72741024,2027-01-02 13:00,Wealdstone FC,Aldershot Town FC,0.6337,3.032,1.756,1.277,1.573,2.745,1.712,2.404
@@ -31,8 +23,8 @@ wales-cymru-championship-north,72546794,2027-01-02 14:00,Gresford Athletic,Llanu
 wales-cymru-championship-north,72546798,2027-01-02 14:00,Holyhead Hotspur,CPD Y Rhyl 1879,0.5437,2.988,1.572,1.416,1.834,2.199,1.742,2.348
 wales-cymru-championship-north,72546800,2027-01-02 14:00,Mold Alexandra FC,Brickfield Rangers,0.5442,2.942,1.549,1.394,1.833,2.2,1.774,2.292
 wales-cymru-championship-north,72546802,2027-01-02 14:00,Ruthin Town,Buckley Town,0.4562,3.104,1.471,1.633,2.202,1.832,1.667,2.498
-northern-ireland-championship-1,72347112,2027-01-02 15:00,Annagh United FC,Dundela FC,0.7731,3.738,2.457,1.281,1.293,4.414,1.387,3.583
-northern-ireland-championship-1,72347120,2027-01-02 15:00,Moyola Park FC,Institute FC,0.3742,3.02,1.285,1.735,2.688,1.593,1.72,2.389
+northern-ireland-championship-1,72347112,2027-01-02 15:00,Annagh United FC,Dundela FC,0.7741,3.74,2.46,1.28,1.292,4.43,1.387,3.587
+northern-ireland-championship-1,72347120,2027-01-02 15:00,Moyola Park FC,Institute FC,0.3766,3.017,1.288,1.729,2.671,1.599,1.723,2.384
 northern-ireland-premiership,77010956,2027-01-02 15:00,Larne FC,Ballymena United,0.8122,2.961,2.007,0.953,1.278,4.596,1.761,2.314
 scotland-premiership,72201816,2027-01-02 15:00,Falkirk FC,Hibernian FC,0.4471,2.467,1.156,1.311,2.228,1.815,2.233,1.811
 scotland-premiership,72201818,2027-01-02 15:00,Heart of Midlothian FC,Kilmarnock FC,0.836,3.795,2.619,1.176,1.22,5.554,1.369,3.707
@@ -48,15 +40,15 @@ scotland-league-one,72204040,2027-01-02 15:00,Montrose FC,Cove Rangers FC,0.5973
 scotland-league-one,72204042,2027-01-02 15:00,Peterhead FC,Ross County FC,0.1755,3.35,1.057,2.292,5.03,1.248,1.537,2.861
 scotland-league-one,72204044,2027-01-02 15:00,Queen of the South FC,Alloa Athletic FC,0.492,2.886,1.429,1.457,2.033,1.968,1.815,2.227
 england-premier-league,72221556,2027-01-02 15:00,Arsenal FC,Ipswich Town,0.9295,3.232,2.378,0.854,1.164,7.093,1.595,2.679
-england-premier-league,72221560,2027-01-02 15:00,Brentford FC,Crystal Palace,0.7579,3.299,2.141,1.158,1.331,4.018,1.562,2.78
-england-premier-league,72221568,2027-01-02 15:00,Liverpool FC,Coventry City,0.8786,3.351,2.384,0.967,1.198,6.06,1.537,2.863
-england-premier-league,72221572,2027-01-02 15:00,Nottingham Forest,Fulham FC,0.6346,2.427,1.407,1.02,1.596,2.678,2.287,1.777
-england-premier-league,72221574,2027-01-02 15:00,Sunderland AFC,Hull City,0.7419,2.686,1.72,0.966,1.383,3.613,1.989,2.012
-england-league-one,72341558,2027-01-02 15:00,Cambridge United,Mansfield Town,0.5549,2.586,1.378,1.209,1.806,2.241,2.092,1.916
-england-league-one,72341562,2027-01-02 15:00,Plymouth Argyle,Luton Town,0.4434,2.798,1.305,1.493,2.257,1.795,1.886,2.128
-england-league-one,72341568,2027-01-02 15:00,Stockport County FC,Burton Albion,0.8797,3.216,2.29,0.926,1.202,5.953,1.604,2.656
-england-league-two,72342556,2027-01-02 15:00,Gillingham FC,Exeter City,0.5608,2.197,1.178,1.019,1.798,2.254,2.656,1.604
-england-league-two,72342562,2027-01-02 15:00,Northampton Town,Bristol Rovers,0.4875,1.891,0.931,0.959,2.045,1.957,3.403,1.416
+england-premier-league,72221560,2027-01-02 15:00,Brentford FC,Crystal Palace,0.758,3.299,2.142,1.158,1.331,4.02,1.562,2.781
+england-premier-league,72221568,2027-01-02 15:00,Liverpool FC,Coventry City,0.8787,3.351,2.384,0.967,1.198,6.062,1.537,2.863
+england-premier-league,72221572,2027-01-02 15:00,Nottingham Forest,Fulham FC,0.6348,2.427,1.407,1.02,1.596,2.679,2.286,1.777
+england-premier-league,72221574,2027-01-02 15:00,Sunderland AFC,Hull City,0.7421,2.686,1.72,0.966,1.382,3.615,1.988,2.012
+england-league-one,72341558,2027-01-02 15:00,Cambridge United,Mansfield Town,0.5545,2.586,1.377,1.209,1.807,2.239,2.092,1.916
+england-league-one,72341562,2027-01-02 15:00,Plymouth Argyle,Luton Town,0.443,2.799,1.305,1.494,2.259,1.794,1.886,2.129
+england-league-one,72341568,2027-01-02 15:00,Stockport County FC,Burton Albion,0.8795,3.216,2.29,0.926,1.202,5.949,1.604,2.656
+england-league-two,72342556,2027-01-02 15:00,Gillingham FC,Exeter City,0.5575,2.193,1.172,1.021,1.807,2.239,2.664,1.601
+england-league-two,72342562,2027-01-02 15:00,Northampton Town,Bristol Rovers,0.4878,1.891,0.932,0.959,2.044,1.958,3.404,1.416
 northern-ireland-premiership,72346506,2027-01-02 15:00,Bangor FC,Portadown FC,0.529,2.321,1.201,1.121,1.896,2.116,2.441,1.694
 northern-ireland-premiership,72346508,2027-01-02 15:00,Coleraine FC,Carrick Rangers,0.7994,3.626,2.434,1.192,1.265,4.776,1.425,3.355
 northern-ireland-premiership,72346510,2027-01-02 15:00,Crusaders FC,Linfield FC,0.1539,2.926,0.892,2.035,5.094,1.244,1.785,2.273
@@ -94,6 +86,7 @@ england-amateur-national-league-north,72759676,2027-01-02 15:00,South Shields,Ra
 england-amateur-national-league-north,72759678,2027-01-02 15:00,Southport FC,Chorley FC,0.4917,2.591,1.283,1.309,2.033,1.968,2.086,1.921
 england-amateur-national-league-north,72759680,2027-01-02 15:00,Spalding United,Hereford FC,0.4984,2.605,1.3,1.305,2.006,1.994,2.071,1.933
 england-amateur-national-league-north,72759682,2027-01-02 15:00,Spennymoor Town FC,Worksop Town,0.43,2.865,1.313,1.552,2.331,1.751,1.832,2.202
+england-amateur-northern-premier-league-premier-division,73018848,2027-01-02 15:00,Alfreton Town FC,Whitby Town,0.7208,3.697,2.324,1.373,1.372,3.691,1.401,3.497
 england-amateur-northern-premier-league-premier-division,73018850,2027-01-02 15:00,Ashton United FC,Curzon Ashton FC,0.4258,2.683,1.223,1.46,2.344,1.744,1.991,2.009
 england-amateur-northern-premier-league-premier-division,73018852,2027-01-02 15:00,Avro FC,FC United of Manchester,0.6511,3.548,2.09,1.458,1.513,2.95,1.454,3.205
 england-amateur-northern-premier-league-premier-division,73018854,2027-01-02 15:00,Bamber Bridge,Warrington Rylands 1906 FC,0.3525,3.542,1.463,2.079,2.918,1.521,1.456,3.193
@@ -146,7 +139,7 @@ italy-serie-c-group-c,73294944,2027-01-02 16:30,Cosenza Calcio,Audace Cerignola,
 italy-serie-c-group-c,73294956,2027-01-02 16:30,AC Savoia 1908,AZ Picerno,0.5727,2.798,1.52,1.278,1.745,2.342,1.886,2.128
 italy-serie-a,71945522,2027-01-02 17:00,AS Roma,Frosinone Calcio,0.8359,4.383,3.025,1.358,1.2,5.998,1.23,5.342
 cyprus-1st-division,73160566,2027-01-02 17:00,Nea Salamina Famagusta,AEL Limassol,0.4679,2.739,1.317,1.422,2.138,1.879,1.938,2.066
-england-premier-league,72221558,2027-01-02 17:30,AFC Bournemouth,Aston Villa,0.6105,2.925,1.654,1.271,1.635,2.575,1.786,2.272
+england-premier-league,72221558,2027-01-02 17:30,AFC Bournemouth,Aston Villa,0.6107,2.926,1.655,1.271,1.634,2.577,1.786,2.272
 israel-premier-league,72225516,2027-01-02 17:30,Maccabi Petah Tikva FC,Beitar Jerusalem FC,0.2396,2.916,1.019,1.896,3.898,1.345,1.793,2.261
 spain-laliga-2,72477734,2027-01-02 17:30,Real Valladolid,Burgos CF,0.682,2.808,1.704,1.104,1.479,3.087,1.878,2.139
 spain-laliga,72478822,2027-01-02 17:30,Real Sociedad San Sebastian,CA Osasuna,0.7442,2.689,1.725,0.964,1.379,3.637,1.986,2.014
@@ -182,7 +175,7 @@ italy-serie-c-group-a,73293464,2027-01-03 13:30,FC Arzignano Valchiampo,Calcio L
 italy-serie-c-group-b,73294202,2027-01-03 13:30,AS Gubbio,Guidonia Montecelio 1937 FC,0.4656,2.628,1.26,1.368,2.146,1.873,2.047,1.955
 italy-serie-a,71945512,2027-01-03 14:00,Como 1907,US Lecce,0.9085,3.285,2.385,0.9,1.177,6.656,1.568,2.76
 italy-serie-a,71945526,2027-01-03 14:00,Udinese Calcio,Atalanta BC,0.3898,2.925,1.271,1.653,2.573,1.636,1.787,2.271
-england-premier-league,72221564,2027-01-03 14:00,Chelsea FC,Newcastle United,0.6902,3.193,1.953,1.241,1.446,3.241,1.616,2.623
+england-premier-league,72221564,2027-01-03 14:00,Chelsea FC,Newcastle United,0.6902,3.193,1.953,1.241,1.446,3.24,1.616,2.623
 france-ligue-1,72036366,2027-01-03 14:00,Le Mans FC,Olympique Lyon,0.3169,3.331,1.308,2.024,3.202,1.454,1.546,2.832
 scotland-premiership,72201824,2027-01-03 14:30,St Mirren FC,Aberdeen FC,0.5076,2.772,1.399,1.374,1.97,2.031,1.909,2.1
 cyprus-1st-division,73160562,2027-01-03 15:00,Als Omonia,Olympiakos Nicosia,0.3945,2.846,1.245,1.601,2.536,1.651,1.847,2.181
@@ -190,9 +183,10 @@ spain-laliga-2,72477714,2027-01-03 15:15,Cadiz CF,Albacete Balompie,0.5263,2.548
 spain-laliga,72478820,2027-01-03 15:15,Real Madrid,Getafe CF,0.9535,3.576,2.67,0.906,1.138,8.272,1.443,3.257
 portugal-liga-portugal,72531098,2027-01-03 15:30,Moreirense FC,Academico de Viseu FC,0.4828,2.421,1.186,1.235,2.068,1.936,2.295,1.772
 portugal-liga-portugal-2,76671886,2027-01-03 15:30,FC Porto B,SCU Torreense,0.3516,2.615,1.079,1.536,2.796,1.557,2.061,1.943
+algeria-ligue-1,75049176,2027-01-03 16:00,ASO Chlef,JS Saoura,0.598,2.073,1.157,0.916,1.699,2.43,2.915,1.522
 france-ligue-1,72036370,2027-01-03 16:15,Lille OSC,Strasbourg Alsace,0.6966,2.803,1.724,1.079,1.452,3.212,1.882,2.133
 france-ligue-1,72036376,2027-01-03 16:15,Paris FC,Le Havre AC,0.8311,3.573,2.457,1.116,1.233,5.301,1.444,3.252
-england-premier-league,72221570,2027-01-03 16:30,Manchester City,Tottenham Hotspur,0.7912,2.696,1.798,0.898,1.315,4.173,1.978,2.022
+england-premier-league,72221570,2027-01-03 16:30,Manchester City,Tottenham Hotspur,0.7914,2.697,1.799,0.898,1.315,4.175,1.978,2.022
 italy-serie-c-group-a,73293454,2027-01-03 16:30,AC Renate,Alcione Milano,0.6356,2.89,1.676,1.213,1.574,2.741,1.813,2.23
 italy-serie-c-group-a,73293456,2027-01-03 16:30,US Pergolettese Crema,AS Cittadella,0.3018,1.878,0.721,1.157,3.012,1.497,3.443,1.409
 italy-serie-c-group-a,73293468,2027-01-03 16:30,Calcio Desenzano,Pro Vercelli 1892,0.5828,2.624,1.441,1.183,1.721,2.388,2.051,1.952
@@ -206,13 +200,16 @@ spain-laliga-2,72477732,2027-01-03 17:30,Real Oviedo,CD Castellon,0.4199,2.408,1
 spain-laliga,72478814,2027-01-03 17:30,Malaga CF,Elche CF,0.5784,3.043,1.663,1.379,1.721,2.387,1.706,2.417
 spain-laliga,72478816,2027-01-03 17:30,Racing Santander,Athletic Bilbao,0.3326,3.429,1.377,2.052,3.075,1.482,1.502,2.993
 israel-premier-league,72225524,2027-01-03 18:15,Hapoel Be`er Sheva FC,Hapoel Petah Tikva FC,0.8672,3.198,2.258,0.941,1.213,5.689,1.614,2.63
+algeria-ligue-1,75049180,2027-01-03 19:00,MC Alger,CR Belouizdad,0.6819,2.211,1.342,0.87,1.508,2.967,2.629,1.614
 italy-serie-a,71945508,2027-01-03 19:45,Bologna FC,Juventus Turin,0.3369,3.2,1.293,1.908,3.0,1.5,1.612,2.633
 france-ligue-1,72036368,2027-01-03 19:45,Racing Club De Lens,Paris Saint-Germain,0.2648,2.983,1.084,1.899,3.639,1.379,1.745,2.342
 spain-laliga-2,72477730,2027-01-03 20:00,RCD Mallorca,Sporting Gijon,0.7655,2.354,1.537,0.816,1.366,3.731,2.391,1.719
 portugal-liga-portugal,72531106,2027-01-03 20:30,Vitoria SC Guimaraes,Rio Ave FC,0.7886,2.51,1.671,0.84,1.328,4.051,2.18,1.848
+algeria-ligue-1,75049174,2027-01-04 16:45,ES Setif,USM Alger,0.5603,2.22,1.19,1.03,1.798,2.253,2.614,1.62
 cyprus-1st-division,73160558,2027-01-04 17:00,Aris Limassol FC,Krasava ENY Ypsonas FC,0.8702,3.121,2.208,0.913,1.214,5.679,1.657,2.522
 portugal-liga-portugal-2,72531770,2027-01-04 18:00,FC Vizela,Leixoes SC,0.4963,2.426,1.208,1.219,2.014,1.986,2.288,1.777
 spain-primera-federacion-group-1,72559354,2027-01-04 18:00,Athletic Bilbao B,CD Lugo,0.6317,2.399,1.387,1.013,1.604,2.656,2.325,1.755
+algeria-ligue-1,75049182,2027-01-04 18:00,JS Kabylie,CS Constantine,0.7461,2.64,1.696,0.943,1.379,3.639,2.035,1.967
 israel-premier-league,72225522,2027-01-04 18:30,Hapoel Tel Aviv FC,Maccabi Tel Aviv FC,0.4164,2.838,1.278,1.56,2.405,1.712,1.853,2.172
 italy-serie-c-group-b,73294210,2027-01-04 19:30,Vis Pesaro 1898,Delfino Pescara,0.2765,2.814,1.041,1.773,3.467,1.405,1.873,2.146
 italy-serie-c-group-c,73294954,2027-01-04 19:30,Scafatese Calcio 1922,Giugliano Calcio 1928,0.6726,3.215,1.934,1.282,1.48,3.084,1.604,2.654
@@ -226,24 +223,25 @@ spain-laliga,72478806,2027-01-04 20:00,Real Betis Seville,Deportivo Alaves,0.727
 portugal-liga-portugal,77245936,2027-01-04 20:15,Estoril Praia,Maritimo Madeira,0.598,2.525,1.409,1.116,1.682,2.466,2.161,1.861
 italy-serie-a,71945532,2027-01-05 17:30,Genoa CFC,AC Monza,0.6737,2.821,1.698,1.123,1.495,3.021,1.867,2.153
 italy-serie-a,71945546,2027-01-05 17:30,Venezia FC,AS Roma,0.2292,3.371,1.16,2.211,4.219,1.311,1.528,2.895
-england-premier-league,72221576,2027-01-05 19:30,Arsenal FC,Brentford FC,0.8073,2.848,1.924,0.925,1.289,4.462,1.845,2.183
-england-premier-league,72221582,2027-01-05 19:30,Everton FC,Aston Villa,0.516,2.807,1.43,1.377,1.937,2.067,1.879,2.138
-england-premier-league,72221592,2027-01-05 19:30,Nottingham Forest,Hull City,0.8096,2.614,1.769,0.845,1.297,4.362,2.062,1.942
-england-premier-league,72221578,2027-01-05 19:30,Brighton & Hove Albion,AFC Bournemouth,0.6559,2.551,1.51,1.041,1.544,2.84,2.131,1.884
+england-premier-league,72221576,2027-01-05 19:30,Arsenal FC,Brentford FC,0.8074,2.849,1.924,0.925,1.289,4.464,1.845,2.184
+england-premier-league,72221582,2027-01-05 19:30,Everton FC,Aston Villa,0.5114,2.846,1.442,1.404,1.954,2.048,1.847,2.181
+england-premier-league,72221592,2027-01-05 19:30,Nottingham Forest,Hull City,0.8098,2.614,1.769,0.845,1.297,4.364,2.061,1.942
+england-premier-league,72221578,2027-01-05 19:30,Brighton & Hove Albion,AFC Bournemouth,0.6561,2.551,1.51,1.041,1.543,2.841,2.131,1.884
 italy-serie-a,71945540,2027-01-05 19:45,AC Milan,ACF Fiorentina,0.7047,3.341,2.07,1.271,1.414,3.417,1.541,2.848
-england-premier-league,72221594,2027-01-05 20:15,Sunderland AFC,Liverpool FC,0.2809,2.859,1.064,1.795,3.437,1.41,1.837,2.195
+england-premier-league,72221594,2027-01-05 20:15,Sunderland AFC,Liverpool FC,0.281,2.859,1.064,1.794,3.435,1.411,1.837,2.195
 italy-serie-a,71945534,2027-01-06 11:30,Juventus Turin,Torino FC,0.8406,3.508,2.43,1.079,1.226,5.433,1.469,3.132
 italy-serie-a,71945530,2027-01-06 14:00,Frosinone Calcio,Bologna FC,0.4942,3.087,1.533,1.554,2.025,1.976,1.678,2.476
 italy-serie-a,71945538,2027-01-06 14:00,US Lecce,Parma Calcio,0.6144,2.739,1.555,1.184,1.632,2.583,1.939,2.065
 italy-serie-a,71945528,2027-01-06 17:00,Atalanta BC,Como 1907,0.3794,3.109,1.332,1.777,2.661,1.602,1.665,2.505
-england-premier-league,72221580,2027-01-06 19:30,Crystal Palace,Chelsea FC,0.3356,3.473,1.401,2.073,3.055,1.487,1.483,3.069
-england-premier-league,72221584,2027-01-06 19:30,Fulham FC,Tottenham Hotspur,0.4611,2.079,0.992,1.088,2.153,1.868,2.9,1.526
-england-premier-league,72221586,2027-01-06 19:30,Ipswich Town,Coventry City,0.5805,3.093,1.695,1.399,1.713,2.403,1.674,2.483
+england-premier-league,72221580,2027-01-06 19:30,Crystal Palace,Chelsea FC,0.336,3.473,1.401,2.071,3.052,1.487,1.484,3.068
+england-premier-league,72221584,2027-01-06 19:30,Fulham FC,Tottenham Hotspur,0.4614,2.079,0.992,1.087,2.152,1.868,2.901,1.526
+england-premier-league,72221586,2027-01-06 19:30,Ipswich Town,Coventry City,0.581,3.094,1.696,1.398,1.712,2.405,1.674,2.484
 italy-serie-a,71945536,2027-01-06 19:45,Lazio Rome,Inter Milano,0.2868,3.456,1.298,2.158,3.538,1.394,1.49,3.039
-england-premier-league,72221588,2027-01-06 20:15,Leeds United,Manchester City,0.319,2.657,1.046,1.611,3.049,1.488,2.017,1.984
+england-premier-league,72221588,2027-01-06 20:15,Leeds United,Manchester City,0.3234,2.726,1.08,1.646,3.027,1.493,1.95,2.052
 italy-serie-a,71945544,2027-01-07 17:30,Sassuolo Calcio,Udinese Calcio,0.5838,2.767,1.521,1.246,1.713,2.402,1.913,2.095
 italy-serie-a,71945542,2027-01-07 19:45,SSC Napoli,Cagliari Calcio,0.8397,2.436,1.686,0.75,1.274,4.651,2.274,1.785
-england-premier-league,72221590,2027-01-07 20:00,Manchester United,Newcastle United,0.6721,3.14,1.888,1.253,1.484,3.066,1.646,2.548
+england-premier-league,72221590,2027-01-07 20:00,Manchester United,Newcastle United,0.6722,3.141,1.888,1.252,1.484,3.067,1.646,2.548
+australia-a-league,72897498,2027-01-08 08:40,Central Coast Mariners,Western Sydney Wanderers,0.2879,3.227,1.214,2.013,3.466,1.406,1.598,2.672
 netherlands-eerste-divisie,72044948,2027-01-08 19:00,Jong PSV Eindhoven,Almere City FC,0.3684,3.296,1.391,1.904,2.761,1.568,1.563,2.776
 netherlands-eredivisie,72041338,2027-01-08 19:00,FC Twente Enschede,Fortuna Sittard,0.9126,3.347,2.436,0.911,1.172,6.825,1.539,2.856
 netherlands-eerste-divisie,72044932,2027-01-08 19:00,FC Eindhoven,Jong AZ Alkmaar,0.5181,3.336,1.704,1.632,1.925,2.081,1.544,2.839
@@ -251,6 +249,8 @@ netherlands-eerste-divisie,72044934,2027-01-08 19:00,FC Volendam,Helmond Sport,0
 netherlands-eerste-divisie,72044930,2027-01-08 19:00,FC Den Bosch,De Graafschap,0.5378,3.071,1.605,1.466,1.853,2.172,1.688,2.454
 germany-bundesliga,72513400,2027-01-08 19:30,Borussia Dortmund,FSV Mainz,0.7329,3.311,2.103,1.207,1.368,3.718,1.556,2.799
 spain-laliga,72478834,2027-01-08 20:00,Elche CF,Getafe CF,0.5809,2.291,1.256,1.035,1.737,2.357,2.491,1.671
+england-league-one,72341592,2027-01-09 12:30,Oxford United,AFC Wimbledon,0.7775,2.523,1.664,0.859,1.341,3.931,2.164,1.859
+england-league-one,72341596,2027-01-09 12:30,Stevenage FC,Cambridge United,0.5486,2.276,1.204,1.072,1.833,2.201,2.516,1.66
 spain-laliga,72478830,2027-01-09 13:00,Atletico Madrid,Racing Santander,0.8964,3.872,2.788,1.084,1.166,7.04,1.347,3.884
 italy-serie-b,73093284,2027-01-09 14:00,Cesena FC,Modena FC,0.3792,2.41,1.033,1.377,2.59,1.629,2.31,1.764
 italy-serie-b,73093290,2027-01-09 14:00,Mantova 1911,Carrarese Calcio,0.6862,2.49,1.517,0.973,1.486,3.057,2.205,1.83
@@ -263,6 +263,12 @@ germany-bundesliga,72513416,2027-01-09 14:30,SC Paderborn 07,RB Leipzig,0.2619,3
 greece-super-league,72936212,2027-01-09 15:00,APO Levadiakos FC,OFI Crete,0.5714,2.444,1.326,1.118,1.759,2.317,2.264,1.791
 greece-super-league-2,74172628,2027-01-09 15:00,Asteras Tripolis B,Panserraikos FC,0.2541,2.716,0.971,1.745,3.665,1.375,1.959,2.042
 greece-super-league-2,74172634,2027-01-09 15:00,Anagennisi Karditsas 1904,Hellas Syrou,0.5666,1.875,1.012,0.863,1.79,2.265,3.453,1.408
+england-league-one,72341578,2027-01-09 15:00,Doncaster Rovers,Wycombe Wanderers,0.4911,2.82,1.395,1.425,2.037,1.964,1.868,2.152
+england-league-one,72341580,2027-01-09 15:00,Huddersfield Town,Barnsley FC,0.8115,3.198,2.167,1.031,1.268,4.725,1.614,2.629
+england-league-two,72342576,2027-01-09 15:00,Bristol Rovers,Rochdale AFC,0.7506,2.671,1.723,0.948,1.371,3.698,2.003,1.997
+england-league-two,72342578,2027-01-09 15:00,Cheltenham Town,Gillingham FC,0.5376,2.886,1.508,1.378,1.857,2.167,1.816,2.226
+england-league-two,72342586,2027-01-09 15:00,Fleetwood Town,Colchester United,0.6518,2.277,1.342,0.935,1.565,2.769,2.514,1.66
+england-league-two,72342596,2027-01-09 15:00,Tranmere Rovers FC,Swindon Town,0.6653,2.44,1.457,0.983,1.529,2.889,2.269,1.788
 netherlands-eredivisie,72041340,2027-01-09 15:30,Sparta Rotterdam,Excelsior Rotterdam,0.5879,3.603,1.989,1.613,1.676,2.479,1.433,3.308
 italy-serie-b,73093294,2027-01-09 16:15,Palermo FC,Empoli FC,0.8468,3.169,2.205,0.964,1.233,5.29,1.63,2.588
 greece-super-league,72936206,2027-01-09 17:00,AEK Athens,Atromitos Athinon,0.9111,3.206,2.331,0.875,1.178,6.622,1.609,2.641
@@ -305,8 +311,19 @@ turkiye-super-lig,72723412,2027-01-15 17:00,Gaziantep FK,Galatasaray Istanbul,0.
 germany-2-bundesliga,72514076,2027-01-15 17:30,Arminia Bielefeld,Hannover 96,0.5886,2.987,1.651,1.337,1.693,2.444,1.742,2.347
 germany-2-bundesliga,72514082,2027-01-15 17:30,Greuther Furth,Karlsruher SC,0.6114,3.022,1.711,1.312,1.629,2.59,1.719,2.391
 france-ligue-1,72036388,2027-01-15 19:45,Olympique Marseille,Lille OSC,0.5771,2.333,1.274,1.06,1.746,2.34,2.422,1.703
+england-championship,72340292,2027-01-15 20:00,West Ham United,Swansea City,0.771,3.345,2.195,1.15,1.311,4.211,1.539,2.854
 germany-2-bundesliga,72514078,2027-01-16 12:00,1. FC Magdeburg,1. FC Heidenheim,0.575,3.226,1.757,1.469,1.726,2.377,1.599,2.669
+england-championship,72340286,2027-01-16 12:30,Queens Park Rangers,Birmingham City,0.5541,2.678,1.425,1.253,1.806,2.241,1.996,2.004
+england-championship,72340290,2027-01-16 12:30,Stoke City,Derby County,0.7171,2.452,1.536,0.916,1.434,3.305,2.254,1.798
+england-championship,72340294,2027-01-16 12:30,Wolverhampton Wanderers,Burnley FC,0.8039,2.897,1.951,0.945,1.29,4.443,1.807,2.239
 greece-super-league,72936226,2027-01-16 15:00,APO Levadiakos FC,POT Iraklis,0.6179,2.479,1.412,1.066,1.633,2.579,2.219,1.821
+england-championship,72340272,2027-01-16 15:00,Blackburn Rovers,West Bromwich Albion,0.3875,2.496,1.082,1.414,2.548,1.646,2.197,1.835
+england-championship,72340274,2027-01-16 15:00,Bolton Wanderers,Southampton FC,0.3464,3.283,1.344,1.939,2.933,1.517,1.569,2.756
+england-championship,72340276,2027-01-16 15:00,Cardiff City,Middlesbrough FC,0.3522,3.494,1.442,2.051,2.915,1.522,1.475,3.105
+england-championship,72340280,2027-01-16 15:00,Lincoln City,Millwall FC,0.4828,2.512,1.23,1.282,2.069,1.935,2.177,1.85
+england-championship,72340282,2027-01-16 15:00,Portsmouth FC,Norwich City,0.4244,2.732,1.243,1.489,2.354,1.738,1.945,2.058
+england-championship,72340284,2027-01-16 15:00,Preston North End,Wrexham AFC,0.4042,2.57,1.139,1.431,2.457,1.687,2.11,1.901
+england-championship,72340288,2027-01-16 15:00,Sheffield United,Bristol City,0.6721,2.72,1.635,1.085,1.502,2.99,1.956,2.046
 belgium-first-division-a,72366544,2027-01-16 15:00,Lommel SK,RSC Anderlecht,0.2604,2.989,1.079,1.91,3.689,1.372,1.741,2.35
 netherlands-eredivisie,72041372,2027-01-16 15:30,SC Telstar,NEC Nijmegen,0.3896,3.069,1.334,1.735,2.587,1.63,1.689,2.451
 france-ligue-1,72036382,2027-01-16 16:15,Angers SCO,Paris Saint-Germain,0.0831,3.076,0.831,2.245,6.598,1.179,1.685,2.461
@@ -321,6 +338,7 @@ france-ligue-1,72036398,2027-01-16 19:45,Strasbourg Alsace,Le Mans FC,0.7218,3.1
 netherlands-eredivisie,72041364,2027-01-16 20:00,Fortuna Sittard,PSV Eindhoven,0.1313,3.58,1.05,2.53,6.064,1.197,1.441,3.265
 turkiye-super-lig,72723418,2027-01-17 10:30,Caykur Rizespor,Genclerbirligi SK,0.7058,2.941,1.824,1.117,1.429,3.33,1.775,2.291
 netherlands-eredivisie,72041362,2027-01-17 11:15,FC Utrecht,FC Twente Enschede,0.2848,3.384,1.267,2.117,3.541,1.394,1.522,2.917
+england-championship,72340278,2027-01-17 12:00,Charlton Athletic,Watford FC,0.5808,2.621,1.437,1.185,1.726,2.377,2.054,1.949
 germany-2-bundesliga,72514072,2027-01-17 12:30,Dynamo Dresden,VFL Wolfsburg,0.4403,2.92,1.356,1.564,2.278,1.782,1.79,2.265
 turkiye-super-lig,72723414,2027-01-17 13:00,Eyupspor,Samsunspor,0.3178,3.33,1.309,2.021,3.193,1.456,1.547,2.829
 switzerland-super-league,74379962,2027-01-17 13:00,FC Zurich,Lausanne-Sport,0.5568,2.985,1.594,1.392,1.79,2.266,1.744,2.345
